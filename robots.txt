@@ -51,3 +51,4 @@ User-agent: FirecrawlAgent
 Disallow: /women-in-cybersecurity-organizations/
 
 Sitemap: https://anshug.github.io/women-in-cybersecurity-organizations/sitemap.xml
+Sitemap: https://anshug.github.io/top-50-security-youtube-channels/sitemap.xml
